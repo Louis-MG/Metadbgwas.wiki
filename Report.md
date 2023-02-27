@@ -12,7 +12,9 @@ There is now demand for bacterial GWAS at a meta-genomic scale: it would allow t
 
 The pipeline MDBGW uses several tools, chosen for their capacity to handle large datasets. The following subsections explain their respective roles and the methods they are based on. To make reading more comfortable, figure Figure 1 shows the summary of the pipeline : step 1 corrects the reads, step 2 finds unitigs, step 3 builds the presence / absence matrix of the unitigs in the samples, uses a linear model to get relevant statistics and the visualisation is done. The words sample and files are used interchangeably, and the dataset designates all the files/samples. "Steps" designates the execution of a tool of the pipeline as well as specific sub-parts of a tool execution.
 
-![figure_pipeline](https://user-images.githubusercontent.com/72504982/221692633-010258dd-d1d3-4614-91e9-31619c8509c7.png)
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/72504982/221692633-010258dd-d1d3-4614-91e9-31619c8509c7.png" />
+</p>
 
 Lighter (L. Song, L. Florea, and B. Langmead, “Lighter: fast and memory-efficient sequencing error correction without counting,” Genome biology, vol. 15, no. 11, pp. 1–13, 2014) is the first tool of the pipeline. Its goal is to correct the sequencing reads given by the user. As MDBGW relies on _k_-mer presence, absence  and abundance in the sequences, having too much _k_-mers that are wrongly quantified would make the analysis results not trust-worthy. Moreover, it allows the user to feed almost-raw reads (they still should be trimmed) to the pipeline, minimising the amount of upstream work required, making it more friendly to beginners and more self-sufficient.
 
