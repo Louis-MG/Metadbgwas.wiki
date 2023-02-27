@@ -1,9 +1,9 @@
 # Input
 
 Other than fasta files, DBGWAS recquires a `strains` file. This file contains the links between the sequencing files, their phenotype and their localisation. It is structured in 4 columns:
-\t*ID
-\t*Pheno
-\t*Path
+*ID
+*Pheno
+*Path
 `ID` can be the name of the file without the extension for example. `Pheno` is either discrete (0 or 1) or continuous (floats from 0 to 1). `Path` is the absolute path to each file. You can obtain it by using the command `readlink -f`.  
 
 # Ouptut
