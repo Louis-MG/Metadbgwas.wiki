@@ -1,1 +1,1 @@
-mettre le rapport complet
+This page contains the report I wrote for my internship. It is for convenience only, as the report is given as a pdf in the repo.
