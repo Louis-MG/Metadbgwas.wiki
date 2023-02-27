@@ -1,6 +1,6 @@
 # Input
 
-Other than fasta files, DBGWAS recquires a `strains` file. This file contains the links between the sequencing files, their phenotype and their localisation. It is structured in 4 columns:
+Other than fasta files, DBGWAS recquires a `strains` file. This file contains the links between the sequencing files, their phenotype and their localisation. It is structured in 3 columns:
 
 * ID
 * Pheno
