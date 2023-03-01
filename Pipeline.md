@@ -1,6 +1,6 @@
 # Overview
 
-Genral view of the pipeline, decomposed in 3 steps:
+General view of the pipeline, decomposed in 3 steps:
 
 <p align="center">
   <img src="https://user-images.githubusercontent.com/72504982/222252565-555d0335-25cd-4656-b6e7-9aeb8948c05e.png" />
