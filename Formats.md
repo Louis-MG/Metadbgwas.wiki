@@ -13,7 +13,9 @@ Other than fasta files, DBGWAS recquires a `strains` file. This file contains th
 The output of DBGWAS is an interactive html page. To access it, go to your `output` folder named after your choice when starting DBGWAS and find the `setp3` folder. Within that folder, you will find a `.html`file. Double click on it. It will open in your default browser. The Home shows the sequences associated with the phenotype, ordered by increasing q-value (corrected p-value). To Get a closer look, click on one of them. It will open the page specific to that sequence.
 
 Example:
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/72504982/222248190-cdd9fc7b-d6cc-45f9-82a1-8635525da1e2.png" />
+</p>
 
-![suppl_comp_table(1)](https://user-images.githubusercontent.com/72504982/222248190-cdd9fc7b-d6cc-45f9-82a1-8635525da1e2.png)
 
 A more detailed example, the original data of DBGWAS's publication: [link](http://pbil.univ-lyon1.fr/datasets/DBGWAS_support/full_dataset_visualization/components/comp_2.html)
