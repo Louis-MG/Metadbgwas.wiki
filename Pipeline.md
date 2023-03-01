@@ -1,3 +1,12 @@
+# Overview
+
+Genral view of the pipeline, decomposed in 3 steps:
+
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/72504982/222251894-2fb5942d-a0c6-4847-9410-9e26be4360e2.png" />
+</p>
+
+
 # Lighter
 
 Lighter is read correction tool based on kmer spectrums. It randomly samples reads, from which it gets _solid_ kmers (ones that pass a threshold test). A bloom filter corresponding to the _solid_ kmers is computed. Then, it corrects _untrusted_ kmers into _trusted_ ones.
