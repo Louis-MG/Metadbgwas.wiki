@@ -2,9 +2,19 @@
 
 Lighter is read correction tool based on kmer spectrums. It randomly samples reads, from which it gets _solid_ kmers (ones that pass a threshold test). A bloom filter corresponding to the _solid_ kmers is computed. Then, it corrects _untrusted_ kmers into _trusted_ ones.
 
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/72504982/222251063-fb51732e-158d-4da6-9236-83b0855808ca.png" />
+</p>
+
+
 # Bcalm2
 
 Bcalm2 is tool designed to build De Bruijn graphs (DBG). In our pipeline, Bcalm2 is used to build one DBG per sample, using all kmers, to obtain the _unitigs_ (non-ambiguous paths in the DBG). Then, builds a global DBG with a frequency threshold to ignore the rarest kmers and extracts the unitigs. This step attempts to keep all kmers that would be rare in individual files but present in most (thus not sequencing errors) while ignoring kmers that are few in the whole dataset (most probably sequencing errors).
+
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/72504982/222250992-c1c51dd7-4775-4ba8-9522-e797b57f9e32.png" />
+</p>
+
 
 # REINDEER
 
