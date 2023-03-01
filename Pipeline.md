@@ -23,3 +23,7 @@ REINDEER is a tool designed to index large datasets and retrieve abundances of s
 # Modified DBGWAS
 
 DBGWAS has been modified to take REINDEER output matrix as input, as well as use a standard format to represent a DBG (nodes and edges files). The modified DBGWAS applies a linear model to the matrix and finds unitigs significantly associated with the phenotype of interest. The output is an interactive visualisation of the results with corrected p-value of the statistical test, a subgraph of the unitigs and their immediate neighbours, and annotations.
+
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/72504982/222251507-22b8cbef-20c3-4942-8d84-b77d109b024e.png" />
+</p>
