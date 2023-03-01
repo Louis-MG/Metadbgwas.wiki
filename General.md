@@ -1,3 +1,0 @@
-MetaDBGWAS is a pipeline built mainly on a modified version of DBGWAS. Its goal is to find DNA sequences associated with a phenotype of a metagenome.
-
-To this end, it creates a De Bruijn graph and build unitigs. From these unitigs, a matrix of presence/absence is made with REINDEER.  The modified DBGWAS then adapts the output of REINDEER to apply a linear model ot the matrix, thus obtaining the sequences of interest. An interactive output is produced, that the user can visualise in a navigator.
